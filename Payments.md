@@ -87,6 +87,16 @@ Authorization: token값
     }
 }
 ```
+#### 인증 실패
+
+```json
+{
+    "statusCode": 401,
+    "responseMessage": "UnAuthorization",
+    "responseData": null
+}
+```
+
 #### INTERNAL SERVER ERROR
 
 ```json
