@@ -16,8 +16,8 @@
     "responseMessage": "Success Find User",
     "responseData": {
         "userIdx": 1,
-        "email": "test@test.com",
-        "name": "테스트"
+        "email": "bghgu@naver.com",
+        "name": "배다슬"
     }
 }
 ```
