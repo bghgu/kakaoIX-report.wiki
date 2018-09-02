@@ -112,6 +112,13 @@ Authorization: token값
 | ------ | ----------------------- | -------------- |
 | GET    | /payments/{payment_idx} | 결제 내역 조회 |
 
+### 요청 헤더
+
+```
+Content-Type: application/json
+Authorization: token값
+```
+
 ### 응답 바디
 
 #### 결제 내역 조회 성공
@@ -170,6 +177,13 @@ Authorization: token값
 | 메소드 | 경로      | 짧은 설명 |
 | ------ | --------- | --------- |
 | POST   | /payments | 결제      |
+
+### 요청 헤더
+
+```
+Content-Type: application/json
+Authorization: token값
+```
 
 ### 응답 바디
 
