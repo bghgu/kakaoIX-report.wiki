@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                                                | 짧은 설명      |
 | ------ | --------------------------------------------------- | -------------- |
-| GET    | /payments?offset={offset}&limit={limit}&sort={sort}&order={order} | 결제 목록 조회 |
+| GET    | /api/payments?offset={offset}&limit={limit}&sort={sort}&order={order} | 결제 목록 조회 |
 
 ### QueryString 설명
 
@@ -111,7 +111,7 @@ Authorization: token값
 
 | 메소드 | 경로                    | 짧은 설명      |
 | ------ | ----------------------- | -------------- |
-| GET    | /payments/{payment_idx} | 결제 내역 조회 |
+| GET    | /api/payments/{payment_idx} | 결제 내역 조회 |
 
 ### 요청 헤더
 
@@ -177,7 +177,7 @@ Authorization: token값
 
 | 메소드 | 경로      | 짧은 설명 |
 | ------ | --------- | --------- |
-| POST   | /payments | 결제      |
+| POST   | /api/payments | 결제      |
 
 ### 요청 헤더
 
