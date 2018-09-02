@@ -1,4 +1,4 @@
-# API
+# Products
 
 ## 상품 목록 조회
 
