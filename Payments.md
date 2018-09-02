@@ -200,22 +200,31 @@ Authorization: token값
 ```
 ### 응답 바디
 
-#### 상품 목록 조회 성공
+#### 결제 성공
 
 ```json
 {
-    "resultCode": 2040,
-    "resultMessage": "Success Delete User",
-    "result": null
+    "statusCode": 201,
+    "responseMessage": "Success Payment",
+    "responseData": null
 }
 ```
-#### 상품 목록 조회 실패
+#### 결제 실패
 
 ```json
 {
-    "resultCode": 4000,
-    "resultMessage": "Fail delete User",
-    "result": null
+    "statusCode": 400,
+    "responseMessage": "Fail Payment",
+    "responseData": null
+}
+```
+#### 존재 하지 않는 상품 결제 시도
+
+```json
+{
+    "statusCode": 400,
+    "responseMessage": "Not Find Product",
+    "responseData": null
 }
 ```
 #### 인증 실패
