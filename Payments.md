@@ -184,7 +184,20 @@ Authorization: token값
 Content-Type: application/json
 Authorization: token값
 ```
+### 요청 바디
 
+```json
+{
+	"productIdx" : "상품 번호",
+	"quantity" : "수량"
+}
+```
+```json
+{
+	"productIdx" : 2,
+	"quantity" : "12"
+}
+```
 ### 응답 바디
 
 #### 상품 목록 조회 성공
