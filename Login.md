@@ -27,22 +27,20 @@ Content-Type: application/json
 
 ```json
 {
-    "resultCode": 2040,
-    "resultMessage": "Success Update User",
-    "result": {
-        "user_idx": 1,
-        "name": "baedaseul",
-        "email": "dsbae@naver.com"
+    "statusCode": 200,
+    "responseMessage": "Login Success",
+    "responseData": {
+        "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJrYWthb0lYIiwidXNlcl9pZHgiOjJ9.tx4VPpI00QwlhZK_u5NeUUAjNB0AABCUoy83NprUXME"
     }
 }
 ```
-#### 회원 정보 수정 실패
+#### 로그인 실패
 
 ```json
 {
-    "resultCode": 4000,
-    "resultMessage": "Fail Update User",
-    "result": null
+    "statusCode": 400,
+    "responseMessage": "Login Fail",
+    "responseData": null
 }
 ```
 #### INTERNAL SERVER ERROR
