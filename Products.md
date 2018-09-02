@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                                                | 짧은 설명      |
 | ------ | --------------------------------------------------- | -------------- |
-| GET    | /products?offset={offset}&limit={limit}&sort={sort}&order={order} | 상품 목록 조회 |
+| GET    | /api/products?offset={offset}&limit={limit}&sort={sort}&order={order} | 상품 목록 조회 |
 
 ### QueryString 설명
 
@@ -79,7 +79,7 @@
 
 | 메소드 | 경로                                                | 짧은 설명      |
 | ------ | --------------------------------------------------- | -------------- |
-| GET    | /products/{productIdx} | 상품 정보 조회 |
+| GET    | /api/products/{productIdx} | 상품 정보 조회 |
 
 ### 응답 바디
 
