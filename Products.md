@@ -13,6 +13,7 @@
 | offset   | 시작 번호(기본값 = 0)           | offset=0        | 0이상 정수              |
 | limit    | 가져올 데이터 갯수(기본값 = 10) | limit=10        | 1이상 정수              |
 | sort     | 정렬 기준(기본값 = productIdx)  | sort=productIdx | productIdx, price, name |
+| order    | 정렬 방법(기본값 = desc)        | order=desc      | asc, desc               |
 
 ### 응답 바디
 
