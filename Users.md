@@ -12,12 +12,12 @@
 
 ```json
 {
-    "resultCode": 2000,
-    "resultMessage": "Success Find User",
-    "result": {
-        "name": "배다슬",
-        "email": "dsbae@smilegate.net",
-        "user_idx": 1
+    "statusCode": 200,
+    "responseMessage": "Success Find User",
+    "responseData": {
+        "userIdx": 1,
+        "email": "test@test.com",
+        "name": "테스트"
     }
 }
 ```
@@ -25,18 +25,18 @@
 
 ```json
 {
-    "resultCode": 4040,
-    "resultMessage": "Not Find User",
-    "result": null
+    "statusCode": 404,
+    "responseMessage": "Not Find User",
+    "responseData": null
 }
 ```
 #### INTERNAL SERVER ERROR
 
 ```json
 {
-    "resultCode": 5000,
-    "resultMessage": "Fail",
-    "result": null
+    "statusCode": 500,
+    "responseMessage": "Fail",
+    "responseData": null
 }
 ```
 ------
@@ -58,6 +58,7 @@ Content-Type: application/json
 {
     "email": "bghgu@naver.com",
     "password": "1234",
+    "name" : "배다슬"
 }
 ```
 
@@ -67,31 +68,27 @@ Content-Type: application/json
 
 ```json
 {
-    "resultCode": 2010,
-    "resultMessage": "Success Save User",
-    "result": {
-        "user_idx": 2,
-        "name": "bghgu",
-        "email": "dsbae@smilegate.net"
-    }
+    "statusCode": 201,
+    "responseMessage": "Success Save User",
+    "responseData": null
 }
 ```
-#### 회원 등록 실패
+#### 중복된 이메일
 
 ```json
 {
-    "resultCode": 4000,
-    "resultMessage": "Fail Save User",
-    "result": null
+    "statusCode": 204,
+    "responseMessage": "Already User",
+    "responseData": null
 }
 ```
 #### INTERNAL SERVER ERROR
 
 ```json
 {
-    "resultCode": 5000,
-    "resultMessage": "Fail",
-    "result": null
+    "statusCode": 500,
+    "responseMessage": "Fail",
+    "responseData": null
 }
 ```
 ------
