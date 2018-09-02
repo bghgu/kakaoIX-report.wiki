@@ -14,6 +14,13 @@
 | limit    | 가져올 데이터 갯수(기본값 = 10) | limit=10        | 1이상 정수              |
 | sort     | 정렬 기준(기본값 = paymentIdx)  | sort=paymentIdx | paymentIdx, price, name |
 
+### 요청 헤더
+
+```
+Content-Type: application/json
+Authorization: token값
+```
+
 ### 응답 바디
 
 #### 결제 목록 조회 성공
