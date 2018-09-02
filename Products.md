@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                                                | 짧은 설명      |
 | ------ | --------------------------------------------------- | -------------- |
-| GET    | /products?offset={offset}&limit={limit}&sort={sort} | 상품 목록 조회 |
+| GET    | /products?offset={offset}&limit={limit}&sort={sort}&order={order} | 상품 목록 조회 |
 
 ### QueryString 설명
 
