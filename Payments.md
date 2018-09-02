@@ -96,7 +96,6 @@ Authorization: token값
     "responseData": null
 }
 ```
-
 #### INTERNAL SERVER ERROR
 
 ```json
@@ -144,6 +143,15 @@ Authorization: token값
 {
     "statusCode": 404,
     "responseMessage": "Not Find Payment",
+    "responseData": null
+}
+```
+#### 인증 실패
+
+```json
+{
+    "statusCode": 401,
+    "responseMessage": "UnAuthorization",
     "responseData": null
 }
 ```
