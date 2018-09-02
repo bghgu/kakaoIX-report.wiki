@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                                                | 짧은 설명      |
 | ------ | --------------------------------------------------- | -------------- |
-| GET    | /payments?offset={offset}&limit={limit}&sort={sort} | 결제 목록 조회 |
+| GET    | /payments?offset={offset}&limit={limit}&sort={sort}&order={order} | 결제 목록 조회 |
 
 ### QueryString 설명
 
@@ -13,6 +13,7 @@
 | offset   | 시작 번호(기본값 = 0)           | offset=0        | 0이상 정수              |
 | limit    | 가져올 데이터 갯수(기본값 = 10) | limit=10        | 1이상 정수              |
 | sort     | 정렬 기준(기본값 = paymentIdx)  | sort=paymentIdx | paymentIdx, price, name |
+| order    | 정렬 방법(기본값 = desc)        | order=desc      | asc, desc               |
 
 ### 요청 헤더
 
