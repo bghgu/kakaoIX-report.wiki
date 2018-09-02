@@ -223,7 +223,7 @@ Authorization: token값
 
 ```json
 {
-    "statusCode": 400,
+    "statusCode": 404,
     "responseMessage": "Not Find Product",
     "responseData": null
 }
