@@ -47,7 +47,7 @@ Content-Type: application/json
 
 ```json
 {
-    "resultCode": 5000,
+    "resultCode": 500,
     "resultMessage": "Fail",
     "result": null
 }
